@@ -112,5 +112,3 @@ This project was developed as a team project.
 My contributions included:
 - TODO: write your contributions here
 
-Original team repository:
-https://github.com/theodoraghiorghita/home_security_iot_system
