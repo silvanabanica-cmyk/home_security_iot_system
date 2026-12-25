@@ -109,6 +109,5 @@ During the delay:
 
 This project was developed as a team project.
 
-My contributions included:
-- TODO: write your contributions here
+
 
